@@ -1,0 +1,4 @@
+pyTelegramBotAPI
+telethon
+nest_asyncio
+requests
